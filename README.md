@@ -1,1 +1,0 @@
-# waseokuni-co
